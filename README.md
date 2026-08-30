@@ -1,4 +1,4 @@
-# 🌾 Kisan Price Advisor
+# 🌾 KisanSetu
 
 **AI-powered sell-or-hold price advisory for Indian farmers.**
 
