@@ -7,12 +7,14 @@ from decision_engine import decide
 from gemini_explainer import explain_decision
 from firestore_logger import save_advisory
 
+
+
 app = FastAPI(title="Kisan Price Advisor API")
 
 # Allow your frontend (Vercel/Netlify) to call this backend (Render) — tighten this list
 # to your actual deployed frontend URL once you have it, instead of "*"
 app.add_middleware(
-    CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"],
+    CORSMiddleware, allow_origins=["https://kisan-price-advisor.vercel.app/"], allow_methods=["*"], allow_headers=["*"],
 )
 
 class AdvisoryRequest(BaseModel):
