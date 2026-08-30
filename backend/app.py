@@ -14,7 +14,15 @@ app = FastAPI(title="Kisan Price Advisor API")
 # Allow your frontend (Vercel/Netlify) to call this backend (Render) — tighten this list
 # to your actual deployed frontend URL once you have it, instead of "*"
 app.add_middleware(
-    CORSMiddleware, allow_origins=["https://kisan-price-advisor.vercel.app/"], allow_methods=["*"], allow_headers=["*"],
+    CORSMiddleware,
+    allow_origins=[
+        "https://kisan-price-advisor.vercel.app",
+        "http://127.0.0.1:5500",
+        "http://localhost:5500",
+    ],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 
 class AdvisoryRequest(BaseModel):
