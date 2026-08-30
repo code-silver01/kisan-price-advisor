@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+xgboost
+joblib
+scikit-learn
+google-genai
+firebase-admin
+python-dotenv
